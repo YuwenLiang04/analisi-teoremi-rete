@@ -1,0 +1,32 @@
+[
+  {
+    "nome": "Teorema di Bolzano",
+    "categoria": "Analisi I",
+    "descrizione": "Se una funzione continua assume segni opposti agli estremi di un intervallo, allora ha almeno uno zero in quell’intervallo.",
+    "dipendenze": ["Continuità"]
+  },
+  {
+    "nome": "Teorema di Weierstrass",
+    "categoria": "Analisi I",
+    "descrizione": "Ogni funzione continua su un intervallo chiuso e limitato ammette massimo e minimo assoluti.",
+    "dipendenze": ["Continuità", "Compattezza"]
+  },
+  {
+    "nome": "Teorema di Fermat",
+    "categoria": "Derivate",
+    "descrizione": "Se una funzione ha un estremo locale interno e derivabile, allora la derivata in quel punto è nulla.",
+    "dipendenze": ["Derivabilità"]
+  },
+  {
+    "nome": "Teorema di Lagrange",
+    "categoria": "Derivate",
+    "descrizione": "Esiste un punto c tale che f'(c) = [f(b)-f(a)] / (b-a) per f continua su [a,b] e derivabile su (a,b).",
+    "dipendenze": ["Derivabilità", "Teorema di Rolle"]
+  },
+  {
+    "nome": "Teorema della media integrale",
+    "categoria": "Integrali",
+    "descrizione": "Se f è continua su [a,b], allora esiste c in [a,b] tale che ∫f = f(c)(b-a).",
+    "dipendenze": ["Integrabilità", "Continuità"]
+  }
+]
